@@ -35,3 +35,36 @@ for(x in person){
     text3 +=person[x]+""
 }
 console.log(text3)
+
+
+var names=["Jon","Omer","Diar"]
+var o;
+for(o of names ){
+
+document.write(o +"<br>") 
+}
+var text=["a","v","q","s","c","r","f","p","t",]
+var l;
+for(l of text)
+    document.write(l +"<br>")
+
+let n=0;
+
+do{
+
+    n+=1;
+     console.log(n)
+}while(n<5)
+
+   let e=0;
+   let r=0;
+while(e<3){
+e++;
+r+=e;
+console.log(e)
+}
+var laptops =['Apple','Lenovo','Dell',"Thinkpad"]
+var z;
+for( x=0;z<laptops.length;x++){
+console.log(laptops[z])
+}
