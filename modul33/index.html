@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<form onsubmit="return validation()" method="post"></form>
+
+    <div class="age-container">
+  <label id="age_label" for="age">Age:</label>
+    <input type="text" id="age" name="age">
+    <span id="name_error">please enter a vaild name</span>
+    <button type="submit" name="age">enter</button>
+ </div>
+  <div class="name-container">
+  <label id="name_label" for="name">Name:</label>
+    <input type="text" id="name" name="name">
+    <span id="age_error">please enter a vaild age</span>
+    <button type="submit" name="age">enter</button>
+ </div>
+<script src="main.js"></script>
+</body>
+</html>
